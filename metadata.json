@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Stopwatch",
+  "description": "A highly precise and beautifully crafted stopwatch application with start, pause, reset, and lap tracking features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
